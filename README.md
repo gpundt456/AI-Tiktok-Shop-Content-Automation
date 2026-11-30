@@ -13,7 +13,7 @@ The project focuses on **remote automation, local AI inference, multi-stage medi
 
 A key feature of this setup is that **the AI models run locally on my computer, while Telegram acts as the remote interface**. With n8n, ComfyUI, Ollama, and the zrok connection running, I can initiate and manage generation from my phone without needing to be at the computer. Completed clips are delivered back through the same Telegram conversation.
 
-The system can generate batches repeatedly through locally running, freely available software and model weights, **without paying per generation to a hosted image/video API**. I can receive the resulting clips on my phone ready to review or assemble. Compute is provided by my own PC, so electricity, hardware, and storage are not free. Software and open-weight models have different licenses; not every component should be described as unrestricted open source.
+The system can generate batches repeatedly through locally running, freely available software and model weights, **without paying per generation to a hosted image/video API**. I can receive the resulting clips on my phone ready to review or assemble. Compute is provided by my own PC, so electricity, hardware, and storage are not free.
 
 ## What the workflow produces
 
