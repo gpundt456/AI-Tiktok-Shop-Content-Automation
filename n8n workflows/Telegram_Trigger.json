@@ -31,7 +31,7 @@
             {
               "id": "725f90c6-c1ca-4a8b-aed2-d5928646f568",
               "leftValue": "={{ $json.message.text }}",
-              "rightValue": "Stop",
+              "rightValue": "Restart",
               "operator": {
                 "type": "string",
                 "operation": "equals"
